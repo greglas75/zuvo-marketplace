@@ -14,7 +14,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/greglas75/zuvo.git",
-        "sha": "c73bb67d650d4a9d8e291f9eb25686779f983053"
+        "sha": "84f0559f2ba240735d79c1f177f3d40481a2df57"
       },
       "homepage": "https://zuvo.dev",
       "tags": ["skills", "multi-agent", "code-quality", "workflow", "tdd", "audits"]
