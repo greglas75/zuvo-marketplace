@@ -9,12 +9,12 @@
   "plugins": [
     {
       "name": "zuvo",
-      "description": "58 skills, 26 specialized agents, quality gates, knowledge store, session recovery, adversarial review (4 providers), and structured workflows. Full SDLC pipeline: brainstorm → plan → execute → ship → deploy → canary → retro. Content writing and optimization. Supports Claude Code, Codex, and Cursor.",
+      "description": "59 skills, 26 specialized agents, quality gates, knowledge store, session recovery, adversarial review (4 providers), and structured workflows. Full SDLC pipeline: brainstorm → plan → execute → ship → deploy → canary → retro. Content writing and optimization. Supports Claude Code, Codex, and Cursor.",
       "category": "development",
       "source": {
         "source": "url",
         "url": "https://github.com/greglas75/zuvo.git",
-        "sha": "f68a5a6415f594c413ee3784be82cecfe16e7e7a"
+        "sha": "9bcdbd2ca995800adf55fcd56c868283d02aa1ad"
       },
       "homepage": "https://zuvo.dev",
       "tags": ["skills", "multi-agent", "code-quality", "workflow", "tdd", "audits"]
